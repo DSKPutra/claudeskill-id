@@ -1,5 +1,8 @@
 # ClaudeSkill.id
 
+> **© 2026 Made by Dea Saka Kurnia Putra — buatan saya, semua hak dilindungi.**
+> Dilarang menyalin, mendistribusikan, memodifikasi, dan melakukan Reverse Engineering tanpa izin tertulis.
+
 Katalog **3.399 skills Claude & Muse** dalam **13 kategori**, berformat `SKILL.md`, siap dipasang di Claude, Claude Code, dan Muse.
 
 Website: **claudeskill-id.vercel.app** *(deploy Vercel dari repo ini)*
