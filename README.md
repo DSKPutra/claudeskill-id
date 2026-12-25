@@ -23,7 +23,18 @@ cd claudeskill-id
 git sparse-checkout set skills/<kategori>/<nama-skill>
 ```
 
-Ganti `USERNAME` dengan username GitHub kamu. Salin folder skill itu ke folder skills Claude atau Muse kamu, baca `SKILL.md`-nya, lalu minta agent memakai skill tersebut.
+Ganti `USERNAME` dengan username GitHub kamu, dan `<kategori>` dengan folder kategori skill tersebut (mis. `coding-devops`). Lalu pasang skill itu ke Claude Code:
+
+```bash
+mkdir -p ~/.claude/skills
+cp -r claudeskill-id/skills/<kategori>/<nama-skill> ~/.claude/skills/
+```
+
+Baca `SKILL.md`-nya, lalu minta agent memakai skill tersebut.
+
+## Kompatibilitas
+
+Mayoritas skill di katalog ini kompatibel dengan Claude Code karena formatnya sama-sama `SKILL.md` dan dipasang di `~/.claude/skills/`. Tapi tidak semuanya utuh: **242 dari 3.399 skill** di repo ini script-nya sengaja dihilangkan demi keamanan, jadi skill tersebut mungkin tidak lengkap atau butuh script dari repo asalnya setelah kamu periksa sendiri. Sebagian skill juga bisa merujuk tool atau layanan khusus platform lain. Selalu baca `SKILL.md` sebelum memasang dan memakai skill apa pun.
 
 ## Kategori
 
